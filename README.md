@@ -1,97 +1,70 @@
-This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
+1. 앱 소개 (Intro)
 
-# Getting Started
+앱 이름: KanaQuiz
 
-> **Note**: Make sure you have completed the [Set Up Your Environment](https://reactnative.dev/docs/set-up-your-environment) guide before proceeding.
+설명: 일본어 학습을 시작하는 분들을 위한 히라가나, 가타카나 암기 퀴즈 앱입니다. 사용자는 원하는 학습 모드를 선택하고, 발음을 들으며 문자를 익힐 수 있습니다.
 
-## Step 1: Start Metro
+2. 주요 기능 (Features)
 
-First, you will need to run **Metro**, the JavaScript build tool for React Native.
+모드 선택:
 
-To start the Metro dev server, run the following command from the root of your React Native project:
+히라가나 퀴즈: 히라가나를 익힐 수 있습니다.
 
-```sh
-# Using npm
+가타카나 퀴즈: 가타카나를 익힐 수 있습니다.
+
+통합 퀴즈: 히라가나와 가타카나를 함께 익힐 수 있습니다.
+
+문제 수 설정:
+
+사용자가 원하는 대로 퀴즈 문제 수를 5개, 10개, 20개 중에서 선택할 수 있습니다.
+
+발음 지원:
+
+각 문제의 정답에 해당하는 일본어 발음을 한국어로 선택하며, 정확한 발음이 맞는지 학습할 수 있습니다.
+
+결과 리포트:
+
+퀴즈가 끝나면 정답 및 오답 수를 포함한 결과를 한눈에 보여줍니다.
+
+3. 사용 방법 (How to Use)
+
+퀴즈 모드 선택: 앱을 실행하고, 히라가나, 가타카나, 또는 통합 모드 중 하나를 선택합니다.
+
+문제 수 설정: 5, 10, 20개 중에서 원하는 문제 수를 선택합니다.
+
+문제 풀기: 제시된 일본어 문자를 보고, 올바른 한글 발음을 고르세요.
+
+결과 확인: 퀴즈를 모두 풀고 나면, 나의 점수를 확인합니다.
+
+4. 설치 및 실행 방법 (Installation & Run)
+
+```bash
+# 프로젝트 클론
+git clone https://github.com/rasaku/KanaQuiz.git
+cd KanaQuizApp
+
+# 의존성 설치
+npm install
+
+# 앱 실행 (예: Expo 사용 시)
 npm start
-
-# OR using Yarn
-yarn start
 ```
 
-## Step 2: Build and run your app
+5. 기술 스택 (Tech Stack)
 
-With Metro running, open a new terminal window/pane from the root of your React Native project, and use one of the following commands to build and run your Android or iOS app:
+- React Native
+- Expo
+- 기타 사용 라이브러리 (예: react-navigation 등)
 
-### Android
+6. 폴더 구조 (Folder Structure)
 
-```sh
-# Using npm
-npm run android
-
-# OR using Yarn
-yarn android
 ```
-
-### iOS
-
-For iOS, remember to install CocoaPods dependencies (this only needs to be run on first clone or after updating native deps).
-
-The first time you create a new project, run the Ruby bundler to install CocoaPods itself:
-
-```sh
-bundle install
+KanaQuizApp/
+├── src/
+│   ├── data/
+│   ├── screens/
+│   ├── styles/
+│   └── ...
+├── App.tsx
+└── README.md
 ```
-
-Then, and every time you update your native dependencies, run:
-
-```sh
-bundle exec pod install
-```
-
-For more information, please visit [CocoaPods Getting Started guide](https://guides.cocoapods.org/using/getting-started.html).
-
-```sh
-# Using npm
-npm run ios
-
-# OR using Yarn
-yarn ios
-```
-
-If everything is set up correctly, you should see your new app running in the Android Emulator, iOS Simulator, or your connected device.
-
-This is one way to run your app — you can also build it directly from Android Studio or Xcode.
-
-## Step 3: Modify your app
-
-Now that you have successfully run the app, let's make changes!
-
-Open `App.tsx` in your text editor of choice and make some changes. When you save, your app will automatically update and reflect these changes — this is powered by [Fast Refresh](https://reactnative.dev/docs/fast-refresh).
-
-When you want to forcefully reload, for example to reset the state of your app, you can perform a full reload:
-
-- **Android**: Press the <kbd>R</kbd> key twice or select **"Reload"** from the **Dev Menu**, accessed via <kbd>Ctrl</kbd> + <kbd>M</kbd> (Windows/Linux) or <kbd>Cmd ⌘</kbd> + <kbd>M</kbd> (macOS).
-- **iOS**: Press <kbd>R</kbd> in iOS Simulator.
-
-## Congratulations! :tada:
-
-You've successfully run and modified your React Native App. :partying_face:
-
-### Now what?
-
-- If you want to add this new React Native code to an existing application, check out the [Integration guide](https://reactnative.dev/docs/integration-with-existing-apps).
-- If you're curious to learn more about React Native, check out the [docs](https://reactnative.dev/docs/getting-started).
-
-# Troubleshooting
-
-If you're having issues getting the above steps to work, see the [Troubleshooting](https://reactnative.dev/docs/troubleshooting) page.
-
-# Learn More
-
-To learn more about React Native, take a look at the following resources:
-
-- [React Native Website](https://reactnative.dev) - learn more about React Native.
-- [Getting Started](https://reactnative.dev/docs/environment-setup) - an **overview** of React Native and how setup your environment.
-- [Learn the Basics](https://reactnative.dev/docs/getting-started) - a **guided tour** of the React Native **basics**.
-- [Blog](https://reactnative.dev/blog) - read the latest official React Native **Blog** posts.
-- [`@facebook/react-native`](https://github.com/facebook/react-native) - the Open Source; GitHub **repository** for React Native.
