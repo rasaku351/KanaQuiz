@@ -1,7 +1,7 @@
 export const Colors = {
   primary: '#b9a0fe',
   secondary: '#e0dbef',
-  tertiary: '#663399', // quizScreenStyles에 추가된 색상
+  tertiary: '#663399',
   success: '#4caf50',
   error: '#ff5c5c',
   background: '#f0f4f7',
